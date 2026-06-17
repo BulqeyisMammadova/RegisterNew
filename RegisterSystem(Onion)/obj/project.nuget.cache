@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "xpRl6gRHWxw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\RegisterSystem(Onion)\\RegisterSystem(Onion).csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Balqeyis\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.9\\microsoft.aspnetcore.openapi.10.0.9.nupkg.sha512",
+    "C:\\Users\\Balqeyis\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,67 @@
+﻿using Microsoft.AspNetCore.Mvc;
+using StudentsRegisterSystem.Business.Services.Abstarctions;
+using StudentsRegisterSystem.Business.DTOs;
+
+namespace StudentsRegisterSystem.API.Controllers;
+
+[Route("api/[controller]")] 
+[ApiController]
+public class StudentsController(IStudentService _service) : ControllerBase
+{
+
+    [HttpGet]
+    public async Task<IActionResult> GetAll()
+    {
+        var list = await _service.GetAllAsync();
+        return Ok(list);
+    }
+
+    [HttpGet("{id}")]
+    public async Task<IActionResult> Get(int id)
+    {
+        var student = await _service.GetByIdAsync(id);
+
+        if (student == null) return NotFound();
+
+        return Ok(student);
+
+    }
+
+    [HttpPost]
+    public async Task<IActionResult> Create(StudentCreateDto dto)
+    {
+        var created = await _service.CreateAsync(dto);
+        if (created == null) return NotFound();
+
+        return Ok(created);
+    }
+
+    [HttpPut("{id}")]
+    public async Task<IActionResult> Update(int id, StudentCreateDto dto)
+    {
+        var success = await _service.UpdateAsync(id, dto);
+
+        if (success == false) return NotFound();
+
+        return Ok(dto);
+
+    }
+
+    [HttpDelete("{id}")]
+    public async Task<IActionResult> Delete(int id)
+    {
+        var success = await _service.DeleteAsync(id);
+
+        if (success == false) return NotFound();
+
+        return Ok();
+
+    }
+
+    [HttpGet("{studentId}/teachers")]
+    public async Task<IActionResult> GetTeachers(int studentId)
+    {
+        var teachers = await _service.GetTeachersAsync(studentId);
+        return Ok(teachers);
+    }
+}

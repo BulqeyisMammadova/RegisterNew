@@ -1,0 +1,6 @@
+@RegisterSystem_Onion__HostAddress = http://localhost:5078
+
+GET {{RegisterSystem_Onion__HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

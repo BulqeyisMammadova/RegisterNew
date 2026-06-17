@@ -1,0 +1,12 @@
+C:\Users\Balqeyis\Desktop\RegisterSystem(Onion)\StudentsRegisterSystem.Core\bin\Debug\net10.0\StudentsRegisterSystem.Core.deps.json
+C:\Users\Balqeyis\Desktop\RegisterSystem(Onion)\StudentsRegisterSystem.Core\bin\Debug\net10.0\StudentsRegisterSystem.Core.dll
+C:\Users\Balqeyis\Desktop\RegisterSystem(Onion)\StudentsRegisterSystem.Core\bin\Debug\net10.0\StudentsRegisterSystem.Core.pdb
+C:\Users\Balqeyis\Desktop\RegisterSystem(Onion)\StudentsRegisterSystem.Core\obj\Debug\net10.0\StudentsRegisterSystem.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Balqeyis\Desktop\RegisterSystem(Onion)\StudentsRegisterSystem.Core\obj\Debug\net10.0\StudentsRegisterSystem.Core.AssemblyInfoInputs.cache
+C:\Users\Balqeyis\Desktop\RegisterSystem(Onion)\StudentsRegisterSystem.Core\obj\Debug\net10.0\StudentsRegisterSystem.Core.AssemblyInfo.cs
+C:\Users\Balqeyis\Desktop\RegisterSystem(Onion)\StudentsRegisterSystem.Core\obj\Debug\net10.0\StudentsRegisterSystem.Core.csproj.CoreCompileInputs.cache
+C:\Users\Balqeyis\Desktop\RegisterSystem(Onion)\StudentsRegisterSystem.Core\obj\Debug\net10.0\StudentsRegisterSystem.Core.sourcelink.json
+C:\Users\Balqeyis\Desktop\RegisterSystem(Onion)\StudentsRegisterSystem.Core\obj\Debug\net10.0\StudentsRegisterSystem.Core.dll
+C:\Users\Balqeyis\Desktop\RegisterSystem(Onion)\StudentsRegisterSystem.Core\obj\Debug\net10.0\refint\StudentsRegisterSystem.Core.dll
+C:\Users\Balqeyis\Desktop\RegisterSystem(Onion)\StudentsRegisterSystem.Core\obj\Debug\net10.0\StudentsRegisterSystem.Core.pdb
+C:\Users\Balqeyis\Desktop\RegisterSystem(Onion)\StudentsRegisterSystem.Core\obj\Debug\net10.0\ref\StudentsRegisterSystem.Core.dll

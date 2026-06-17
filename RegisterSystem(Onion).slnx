@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="StudentsRegistartionSystem.Business/StudentsRegisterSystem.Business.csproj" />
+  <Project Path="StudentsRegisterSystem.API/StudentsRegisterSystem.API.csproj" />
+  <Project Path="StudentsRegisterSystem.Core/StudentsRegisterSystem.Core.csproj" />
+  <Project Path="StudentsRegisterSystem.DataAccess/StudentsRegisterSystem.DataAccess.csproj" />
+</Solution>
