@@ -1,122 +1,12 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{F96EB788-B9A9-1A1B-E121-CA46322F81D1}|StudentsRegisterSystem.API\\StudentsRegisterSystem.API.csproj|c:\\users\\balqeyis\\desktop\\registersystem(onion)\\studentsregistersystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F96EB788-B9A9-1A1B-E121-CA46322F81D1}|StudentsRegisterSystem.API\\StudentsRegisterSystem.API.csproj|solutionrelative:studentsregistersystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F96EB788-B9A9-1A1B-E121-CA46322F81D1}|StudentsRegisterSystem.API\\StudentsRegisterSystem.API.csproj|c:\\users\\balqeyis\\desktop\\registersystem(onion)\\studentsregistersystem.api\\controllers\\subjectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F96EB788-B9A9-1A1B-E121-CA46322F81D1}|StudentsRegisterSystem.API\\StudentsRegisterSystem.API.csproj|solutionrelative:studentsregistersystem.api\\controllers\\subjectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F96EB788-B9A9-1A1B-E121-CA46322F81D1}|StudentsRegisterSystem.API\\StudentsRegisterSystem.API.csproj|c:\\users\\balqeyis\\desktop\\registersystem(onion)\\studentsregistersystem.api\\controllers\\universitiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F96EB788-B9A9-1A1B-E121-CA46322F81D1}|StudentsRegisterSystem.API\\StudentsRegisterSystem.API.csproj|solutionrelative:studentsregistersystem.api\\controllers\\universitiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{643AE870-2526-68D2-E951-DBE495C27B69}|StudentsRegistartionSystem.Business\\StudentsRegisterSystem.Business.csproj|c:\\users\\balqeyis\\desktop\\registersystem(onion)\\studentsregistartionsystem.business\\services\\implementations\\universityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{643AE870-2526-68D2-E951-DBE495C27B69}|StudentsRegistartionSystem.Business\\StudentsRegisterSystem.Business.csproj|solutionrelative:studentsregistartionsystem.business\\services\\implementations\\universityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F96EB788-B9A9-1A1B-E121-CA46322F81D1}|StudentsRegisterSystem.API\\StudentsRegisterSystem.API.csproj|c:\\users\\balqeyis\\desktop\\registersystem(onion)\\studentsregistersystem.api\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F96EB788-B9A9-1A1B-E121-CA46322F81D1}|StudentsRegisterSystem.API\\StudentsRegisterSystem.API.csproj|solutionrelative:studentsregistersystem.api\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F96EB788-B9A9-1A1B-E121-CA46322F81D1}|StudentsRegisterSystem.API\\StudentsRegisterSystem.API.csproj|c:\\users\\balqeyis\\desktop\\registersystem(onion)\\studentsregistersystem.api\\controllers\\teacherscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F96EB788-B9A9-1A1B-E121-CA46322F81D1}|StudentsRegisterSystem.API\\StudentsRegisterSystem.API.csproj|solutionrelative:studentsregistersystem.api\\controllers\\teacherscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": [
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 3,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "UniversityService.cs",
-              "DocumentMoniker": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegistartionSystem.Business\\Services\\Implementations\\UniversityService.cs",
-              "RelativeDocumentMoniker": "StudentsRegistartionSystem.Business\\Services\\Implementations\\UniversityService.cs",
-              "ToolTip": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegistartionSystem.Business\\Services\\Implementations\\UniversityService.cs",
-              "RelativeToolTip": "StudentsRegistartionSystem.Business\\Services\\Implementations\\UniversityService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-16T22:40:42.386Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "UniversitiesController.cs",
-              "DocumentMoniker": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegisterSystem.API\\Controllers\\UniversitiesController.cs",
-              "RelativeDocumentMoniker": "StudentsRegisterSystem.API\\Controllers\\UniversitiesController.cs",
-              "ToolTip": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegisterSystem.API\\Controllers\\UniversitiesController.cs",
-              "RelativeToolTip": "StudentsRegisterSystem.API\\Controllers\\UniversitiesController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-16T22:41:12.131Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "SubjectsController.cs",
-              "DocumentMoniker": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegisterSystem.API\\Controllers\\SubjectsController.cs",
-              "RelativeDocumentMoniker": "StudentsRegisterSystem.API\\Controllers\\SubjectsController.cs",
-              "ToolTip": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegisterSystem.API\\Controllers\\SubjectsController.cs",
-              "RelativeToolTip": "StudentsRegisterSystem.API\\Controllers\\SubjectsController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-16T22:41:12.237Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegisterSystem.API\\Program.cs",
-              "RelativeDocumentMoniker": "StudentsRegisterSystem.API\\Program.cs",
-              "ToolTip": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegisterSystem.API\\Program.cs*",
-              "RelativeToolTip": "StudentsRegisterSystem.API\\Program.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-16T22:35:52.082Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "StudentsController.cs",
-              "DocumentMoniker": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegisterSystem.API\\Controllers\\StudentsController.cs",
-              "RelativeDocumentMoniker": "StudentsRegisterSystem.API\\Controllers\\StudentsController.cs",
-              "ToolTip": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegisterSystem.API\\Controllers\\StudentsController.cs",
-              "RelativeToolTip": "StudentsRegisterSystem.API\\Controllers\\StudentsController.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-16T22:41:12.025Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "TeachersController.cs",
-              "DocumentMoniker": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegisterSystem.API\\Controllers\\TeachersController.cs",
-              "RelativeDocumentMoniker": "StudentsRegisterSystem.API\\Controllers\\TeachersController.cs",
-              "ToolTip": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegisterSystem.API\\Controllers\\TeachersController.cs",
-              "RelativeToolTip": "StudentsRegisterSystem.API\\Controllers\\TeachersController.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-16T22:41:12.347Z",
-              "EditorCaption": ""
-            }
-          ]
-        }
-      ]
+      "DocumentGroups": []
     }
   ]
 }

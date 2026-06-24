@@ -1,11 +1,13 @@
-﻿using Microsoft.AspNetCore.Mvc;
-using StudentsRegisterSystem.Business.Services.Abstarctions;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using StudentsRegisterSystem.Business.DTOs;
+using StudentsRegisterSystem.Business.Services.Abstarctions;
 
 namespace StudentsRegisterSystem.API.Controllers;
 
 [Route("api/[controller]")]
 [ApiController]
+[Authorize]
 public class SubjectsController(ISubjectService _service) : ControllerBase
 {
 
@@ -29,6 +31,7 @@ public class SubjectsController(ISubjectService _service) : ControllerBase
     }
 
     [HttpPost]
+    [Authorize(Roles = "Admin")]
     public async Task<IActionResult> Create(SubjectCreateDto dto)
     {
         var created = await _service.CreateAsync(dto);
@@ -36,6 +39,7 @@ public class SubjectsController(ISubjectService _service) : ControllerBase
     }
 
     [HttpPut("{id}")]
+    [Authorize(Roles = "Admin")]
     public async Task<IActionResult> Update(int id, SubjectCreateDto dto)
     {
         var success = await _service.UpdateAsync(id, dto);
@@ -47,6 +51,7 @@ public class SubjectsController(ISubjectService _service) : ControllerBase
     }
 
     [HttpDelete("{id}")]
+    [Authorize(Roles = "Admin")]
     public async Task<IActionResult> Delete(int id)
     {
         var success = await _service.DeleteAsync(id);

@@ -2,11 +2,13 @@
 using Microsoft.AspNetCore.Mvc;
 using StudentsRegisterSystem.Business.Services.Abstarctions;
 using StudentsRegisterSystem.Business.DTOs;
+using Microsoft.AspNetCore.Authorization;
 
 namespace StudentsRegisterSystem.API.Controllers;
 
 [Route("api/[controller]")]
 [ApiController]
+[Authorize]
 public class TeachersController(ITeacherService _service) : ControllerBase
 {
 
@@ -27,6 +29,7 @@ public class TeachersController(ITeacherService _service) : ControllerBase
     }
 
     [HttpPost]
+    [Authorize(Roles = "Admin")]
     public async Task<IActionResult> Create(TeacherCreateDto dto)
     {
         if (dto.Phones == null) return NotFound();
@@ -38,6 +41,7 @@ public class TeachersController(ITeacherService _service) : ControllerBase
     }
 
     [HttpPut("{id}")]
+    [Authorize(Roles = "Admin")]
     public async Task<IActionResult> Update(int id, TeacherCreateDto dto)
     {
         var success = await _service.UpdateAsync(id, dto);
@@ -47,6 +51,7 @@ public class TeachersController(ITeacherService _service) : ControllerBase
     }
 
     [HttpDelete("{id}")]
+    [Authorize(Roles = "Admin")]
     public async Task<IActionResult> Delete(int id)
     {
         var success = await _service.DeleteAsync(id);
@@ -58,6 +63,7 @@ public class TeachersController(ITeacherService _service) : ControllerBase
     }
 
     [HttpPost("{id}/phones")]
+    [Authorize(Roles = "Admin,Teacher")]
     public async Task<IActionResult> AddPhone(int id, [FromBody] string number)
     {
         var success = await _service.AddPhoneAsync(id, number);
@@ -67,6 +73,7 @@ public class TeachersController(ITeacherService _service) : ControllerBase
     }
 
     [HttpPost("{teacherId}/subjects/{subjectId}")]
+    [Authorize(Roles = "Admin,Teacher")]
     public async Task<IActionResult> AssignSubject(int teacherId, int subjectId)
     {
         var success = await _service.AssignSubjectAsync(teacherId, subjectId);
@@ -79,6 +86,7 @@ public class TeachersController(ITeacherService _service) : ControllerBase
     }
 
     [HttpGet("{teacherId}/subjects")]
+    [Authorize(Roles = "Admin,Teacher")]
     public async Task<IActionResult> GetSubjects(int teacherId)
     {
         var subjects = await _service.GetSubjectsAsync(teacherId);
@@ -86,6 +94,7 @@ public class TeachersController(ITeacherService _service) : ControllerBase
     }
 
     [HttpPost("{teacherId}/students/{studentId}")]
+
     public async Task<IActionResult> AssignStudent(int teacherId, int studentId)
     {
         var success = await _service.AssignStudentAsync(teacherId, studentId);
@@ -97,6 +106,7 @@ public class TeachersController(ITeacherService _service) : ControllerBase
     }
 
     [HttpGet("{teacherId}/students")]
+    [Authorize(Roles = "Admin,Teacher")]
     public async Task<IActionResult> GetStudents(int teacherId)
     {
         var students = await _service.GetStudentsAsync(teacherId);

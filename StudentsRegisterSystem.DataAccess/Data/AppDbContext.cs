@@ -16,6 +16,9 @@ public class AppDbContext : DbContext
     public DbSet<TeacherSubject> TeacherSubjects => Set<TeacherSubject>();
     public DbSet<TeacherStudent> TeacherStudents => Set<TeacherStudent>();
 
+    public DbSet<User> Users => Set<User>();
+
+
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         modelBuilder.Entity<TeacherPhone>()
@@ -52,6 +55,11 @@ public class AppDbContext : DbContext
             .HasForeignKey(x => x.StudentId)
             .OnDelete(DeleteBehavior.Restrict);
 
+        modelBuilder.Entity<User>()
+        .HasIndex(u => u.Username)
+        .IsUnique();
+
         base.OnModelCreating(modelBuilder);
+
     }
 }

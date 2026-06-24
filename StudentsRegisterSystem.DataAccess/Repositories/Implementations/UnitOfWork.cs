@@ -15,6 +15,7 @@ public class UnitOfWork : IUnitOfWork
     public IGenericRepository<Subject> Subjects { get; }
     public IGenericRepository<TeacherSubject> TeacherSubjects { get; }
     public IGenericRepository<TeacherStudent> TeacherStudents { get; }
+    public IGenericRepository<User> Users { get; }
 
     public UnitOfWork(AppDbContext context)
     {
@@ -26,6 +27,7 @@ public class UnitOfWork : IUnitOfWork
         Subjects = new GenericRepository<Subject>(context);
         TeacherSubjects = new GenericRepository<TeacherSubject>(context);
         TeacherStudents = new GenericRepository<TeacherStudent>(context);
+        Users = new GenericRepository<User>(context);
     }
 
     public Task<int> SaveChangesAsync() => _context.SaveChangesAsync();
