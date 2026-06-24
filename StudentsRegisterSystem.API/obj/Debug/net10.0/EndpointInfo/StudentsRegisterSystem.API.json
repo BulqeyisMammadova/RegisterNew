@@ -807,6 +807,18 @@
           }
         }
       }
+    },
+    "/api/Users/test-error": {
+      "get": {
+        "tags": [
+          "Users"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
     }
   },
   "components": {

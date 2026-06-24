@@ -38,12 +38,7 @@ public class UsersController(IAuthService authService) : ControllerBase
     }
 
 
-    [HttpPost("refresh-token")]
-    public async Task<IActionResult> RefreshToken([FromBody] string token)
-    {
-        var newToken = await authService.RefreshTokenAsync(token);
-        if (newToken == null) return BadRequest("Invalid or expired refresh token");
+    
 
-        return Ok(newToken);
-    }
+
 }

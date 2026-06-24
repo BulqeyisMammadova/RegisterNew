@@ -499,5 +499,15 @@
       }
     ],
     "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StudentsRegisterSystem.API.Controllers.UsersController",
+    "Method": "TestError",
+    "RelativePath": "api/Users/test-error",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
   }
 ]

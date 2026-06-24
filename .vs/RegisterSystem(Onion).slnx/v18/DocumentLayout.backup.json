@@ -1,12 +1,71 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F96EB788-B9A9-1A1B-E121-CA46322F81D1}|StudentsRegisterSystem.API\\StudentsRegisterSystem.API.csproj|c:\\users\\balqeyis\\desktop\\registersystem(onion)\\studentsregistersystem.api\\middlewares\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96EB788-B9A9-1A1B-E121-CA46322F81D1}|StudentsRegisterSystem.API\\StudentsRegisterSystem.API.csproj|solutionrelative:studentsregistersystem.api\\middlewares\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96EB788-B9A9-1A1B-E121-CA46322F81D1}|StudentsRegisterSystem.API\\StudentsRegisterSystem.API.csproj|c:\\users\\balqeyis\\desktop\\registersystem(onion)\\studentsregistersystem.api\\models\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96EB788-B9A9-1A1B-E121-CA46322F81D1}|StudentsRegisterSystem.API\\StudentsRegisterSystem.API.csproj|solutionrelative:studentsregistersystem.api\\models\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96EB788-B9A9-1A1B-E121-CA46322F81D1}|StudentsRegisterSystem.API\\StudentsRegisterSystem.API.csproj|c:\\users\\balqeyis\\desktop\\registersystem(onion)\\studentsregistersystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96EB788-B9A9-1A1B-E121-CA46322F81D1}|StudentsRegisterSystem.API\\StudentsRegisterSystem.API.csproj|solutionrelative:studentsregistersystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GlobalExceptionHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegisterSystem.API\\Middlewares\\GlobalExceptionHandler.cs",
+              "RelativeDocumentMoniker": "StudentsRegisterSystem.API\\Middlewares\\GlobalExceptionHandler.cs",
+              "ToolTip": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegisterSystem.API\\Middlewares\\GlobalExceptionHandler.cs",
+              "RelativeToolTip": "StudentsRegisterSystem.API\\Middlewares\\GlobalExceptionHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T10:36:52.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ErrorResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegisterSystem.API\\Models\\ErrorResponse.cs",
+              "RelativeDocumentMoniker": "StudentsRegisterSystem.API\\Models\\ErrorResponse.cs",
+              "ToolTip": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegisterSystem.API\\Models\\ErrorResponse.cs",
+              "RelativeToolTip": "StudentsRegisterSystem.API\\Models\\ErrorResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T09:16:48.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegisterSystem.API\\Program.cs",
+              "RelativeDocumentMoniker": "StudentsRegisterSystem.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Balqeyis\\Desktop\\RegisterSystem(Onion)\\StudentsRegisterSystem.API\\Program.cs",
+              "RelativeToolTip": "StudentsRegisterSystem.API\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAEUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T07:25:24.707Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
