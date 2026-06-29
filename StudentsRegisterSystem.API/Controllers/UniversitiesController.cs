@@ -12,9 +12,9 @@ namespace StudentsRegisterSystem.API.Controllers;
 public class UniversitiesController(IUniversityService _service) : ControllerBase
 {
     [HttpGet]
-    public async Task<IActionResult> GetAll()
+    public async Task<IActionResult> GetAll([FromQuery] PaginationParams p)
     {
-        var list = await _service.GetAllAsync();
+        var list = await _service.GetAllAsync(p);
         return Ok(list);
     }
 

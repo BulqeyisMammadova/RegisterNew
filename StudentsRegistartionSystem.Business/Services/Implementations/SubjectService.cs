@@ -1,5 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using StudentsRegisterSystem.Business.DTOs;
+using StudentsRegisterSystem.Business.Extensions;
 using StudentsRegisterSystem.Business.Services.Abstarctions;
 using StudentsRegisterSystem.Core.Entities;
 using StudentsRegisterSystem.DataAccess.Repositories.Abstarctions;
@@ -41,15 +42,17 @@ public class SubjectService(IUnitOfWork unitOfWork) : ISubjectService
 
     }
 
-    public async Task<List<SubjectDto>> GetAllAsync()
+    public async Task<List<SubjectDto>> GetAllAsync(PaginationParams p)
     {
-        var subjects = await unitOfWork.Subjects.GetAllAsync();
-        return subjects.Select(s => new SubjectDto()
-        {
-            Id = s.Id,
-            Name = s.Name
-        }).ToList();
+        var allSubject = await unitOfWork.Subjects.Query()
+                        .OrderBy(s => s.Id)
+                        .Select(s => new SubjectDto { Id = s.Id, Name = s.Name })
+                        .ToPagedAsync(p);
+        return allSubject;
     }
+    
+
+
 
     public async Task<SubjectDto?> GetByIdAsync(int id)
     {

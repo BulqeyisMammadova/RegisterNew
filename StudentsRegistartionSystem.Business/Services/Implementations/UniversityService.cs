@@ -1,4 +1,5 @@
 ﻿using StudentsRegisterSystem.Business.DTOs;
+using StudentsRegisterSystem.Business.Extensions;
 using StudentsRegisterSystem.Business.Services.Abstarctions;
 using StudentsRegisterSystem.Core.Entities;
 using StudentsRegisterSystem.DataAccess.Repositories.Abstarctions;
@@ -31,15 +32,15 @@ public class UniversityService(IUnitOfWork unitOfWork) : IUniversityService
         return true;
     }
 
-    public async Task<List<UniversityDto>> GetAllAsync()
+    public async Task<List<UniversityDto>> GetAllAsync(PaginationParams p)
     {
-        var universities = await unitOfWork.Universities.GetAllAsync();
-        return universities.Select(u => new UniversityDto
-        {
-            Id = u.Id,
-            Name = u.Name
-        }).ToList();
+        var allUniversity = await unitOfWork.Universities.Query()
+        .OrderBy(u => u.Id)
+        .Select(u => new UniversityDto { Id = u.Id, Name = u.Name })
+        .ToPagedAsync(p);
+        return allUniversity;
     }
+    
 
     public async Task<UniversityDto?> GetByIdAsync(int id)
     {

@@ -1,5 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using StudentsRegisterSystem.Business.DTOs;
+using StudentsRegisterSystem.Business.Extensions;
 using StudentsRegisterSystem.Business.Services.Abstarctions;
 using StudentsRegisterSystem.Core.Entities;
 using StudentsRegisterSystem.DataAccess.Repositories.Abstarctions;
@@ -87,26 +88,24 @@ public class TeacherService(IUnitOfWork unitOfWork) : ITeacherService
 
     }
 
-    public async Task<List<TeacherDto>> GetAllAsync()
+    public async Task<List<TeacherDto>> GetAllAsync(PaginationParams p)
     {
-        var teachers = await unitOfWork.Teachers.Query()
-            .Include(teacher => teacher.Phones)
-            .ToListAsync();
-        return teachers.Select(teacher => new TeacherDto
-        {
-            Id = teacher.Id,
-            FirstName = teacher.FirstName,
-            LastName = teacher.LastName,
-            Email = teacher.Email,
-            UniversityId = teacher.UniversityId,
-            Phones = teacher.Phones.Select(phone => new PhoneDto
-            {
-                Id = phone.Id,
-                Number = phone.Number
-            }).ToList()
-        }).ToList();
-
+        var allTeacher = await unitOfWork.Teachers.Query()
+         .Include(t => t.Phones)
+         .OrderBy(t => t.Id)
+         .Select(t => new TeacherDto
+         {
+             Id = t.Id,
+             FirstName = t.FirstName,
+             LastName = t.LastName,
+             Email = t.Email,
+             UniversityId = t.UniversityId,
+             Phones = t.Phones.Select(ph => new PhoneDto { Id = ph.Id, Number = ph.Number }).ToList()
+         })
+         .ToPagedAsync(p);
+        return allTeacher;
     }
+    
 
     public async Task<TeacherDto?> GetByIdAsync(int id)
     {
@@ -127,35 +126,39 @@ public class TeacherService(IUnitOfWork unitOfWork) : ITeacherService
     }
 
 
-    public async Task<List<StudentDto>> GetStudentsAsync(int teacherId)
+    
+
+    public async Task<List<StudentDto>> GetStudentsAsync(int teacherId, PaginationParams p)
     {
         var students = await unitOfWork.TeacherStudents.Query()
-            .Include(x => x.Student)
             .Where(x => x.TeacherId == teacherId)
-            .ToListAsync();
-
-        return students.Select(s => new StudentDto
-        {
-            Id = s.Student.Id,
-            FirstName = s.Student.FirstName,
-            LastName = s.Student.LastName,
-            Email = s.Student.Email,
-            UniversityId = s.Student.UniversityId
-        }).ToList();
+            .OrderBy(x => x.StudentId)
+            .Select(x => new StudentDto
+            {
+                Id = x.Student.Id,
+                FirstName = x.Student.FirstName,
+                LastName = x.Student.LastName,
+                Email = x.Student.Email,
+                UniversityId = x.Student.UniversityId
+            })
+            .ToPagedAsync(p);
+        return students;
     }
 
 
 
-
-    public async Task<List<SubjectDto>> GetSubjectsAsync(int teacherId)
+    public async Task<List<SubjectDto>> GetSubjectsAsync(int teacherId, PaginationParams p)
     {
-        var subjects = await unitOfWork.TeacherSubjects.Query().Include(x => x.Subject).Where(x => x.TeacherId == teacherId)
-             .ToListAsync();
-        return subjects.Select(s => new SubjectDto
-        {
-            Id = s.Subject.Id,
-            Name = s.Subject.Name
-        }).ToList();
+        var allSubject =  await unitOfWork.TeacherSubjects.Query()
+            .Where(x => x.TeacherId == teacherId)
+            .OrderBy(x => x.SubjectId)
+            .Select(x => new SubjectDto
+            {
+                Id = x.Subject.Id,
+                Name = x.Subject.Name
+            })
+            .ToPagedAsync(p);
+        return allSubject;
     }
 
 

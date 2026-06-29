@@ -13,9 +13,9 @@ public class TeachersController(ITeacherService _service) : ControllerBase
 {
 
     [HttpGet]
-    public async Task<IActionResult> GetAll()
+    public async Task<IActionResult> GetAll([FromQuery] PaginationParams p)
     {
-        var list = await _service.GetAllAsync();
+        var list = await _service.GetAllAsync(p);
         return Ok(list);
     }
 
@@ -87,11 +87,19 @@ public class TeachersController(ITeacherService _service) : ControllerBase
 
     [HttpGet("{teacherId}/subjects")]
     [Authorize(Roles = "Admin,Teacher")]
-    public async Task<IActionResult> GetSubjects(int teacherId)
+    public async Task<IActionResult> GetSubjects(int teacherId, [FromQuery] PaginationParams p)
     {
-        var subjects = await _service.GetSubjectsAsync(teacherId);
+        var subjects = await _service.GetSubjectsAsync(teacherId, p);
         return Ok(subjects);
     }
+
+
+
+   
+  
+
+
+
 
     [HttpPost("{teacherId}/students/{studentId}")]
 
@@ -107,9 +115,12 @@ public class TeachersController(ITeacherService _service) : ControllerBase
 
     [HttpGet("{teacherId}/students")]
     [Authorize(Roles = "Admin,Teacher")]
-    public async Task<IActionResult> GetStudents(int teacherId)
+    public async Task<IActionResult> GetStudents(int teacherId, [FromQuery] PaginationParams p)
     {
-        var students = await _service.GetStudentsAsync(teacherId);
+        var students = await _service.GetStudentsAsync(teacherId,p);
         return Ok(students);
     }
+
+    
+   
 }

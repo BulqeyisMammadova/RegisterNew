@@ -4,7 +4,7 @@ namespace StudentsRegisterSystem.Business.Services.Abstarctions;
 
 public interface IStudentService
 {
-    Task<List<StudentDto>> GetAllAsync();
+    Task<List<StudentDto>> GetAllAsync(PaginationParams p);
     Task<StudentDto?> GetByIdAsync(int id);
     Task<StudentDto?> CreateAsync(StudentCreateDto dto);
     Task<bool> UpdateAsync(int id, StudentCreateDto dto);

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StudentsRegisterSystem.Business")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4d30b428c09ad92717be2180a4a180058b5bde36")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fd7737bf8226018b58baa23a37a75a5c4d435fac")]
 [assembly: System.Reflection.AssemblyProductAttribute("StudentsRegisterSystem.Business")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StudentsRegisterSystem.Business")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -12,11 +12,12 @@ public class StudentsController(IStudentService _service) : ControllerBase
 {
 
     [HttpGet]
-    public async Task<IActionResult> GetAll()
+    public async Task<IActionResult> GetAll([FromQuery] PaginationParams p)
     {
-        var list = await _service.GetAllAsync();
+        var list = await _service.GetAllAsync(p);
         return Ok(list);
     }
+    
 
     [HttpGet("{id}")]
     public async Task<IActionResult> Get(int id)
